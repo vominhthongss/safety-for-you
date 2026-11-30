@@ -1,6 +1,7 @@
 # AGENTS.md — Safety For You
 
 This file is the canonical instruction set for AI coding assistants and contributors. `CHATGPT.md` delegates to this file. Follow these rules for all code and documentation changes.
+Không cần phải đọc docs/en
 
 ## Project context
 
