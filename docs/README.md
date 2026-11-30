@@ -2,6 +2,20 @@
 
 Safety For You is free, nonprofit, open-source software under the [MIT License](../LICENSE). It provides supplementary disaster information for Japan; it does **not** replace JMA, J-Alert, municipalities, or emergency broadcasts.
 
+## Structured documentation (English)
+
+The primary English engineering documentation is organized under `docs/en/` in five sections:
+
+| Section | Directory | Key documents |
+| --- | --- | --- |
+| **01 — Requirements** | [en/01-requirements/](en/01-requirements/README.md) | [Product requirements](en/01-requirements/product-requirements.md) · [Safety and data policy](en/01-requirements/safety-and-data-policy.md) |
+| **02 — Architecture & Design** | [en/02-architecture-design/](en/02-architecture-design/README.md) | [System architecture](en/02-architecture-design/system-architecture.md) · [Map & hazard zones](en/02-architecture-design/map-and-hazard-zones.md) · [UI & localization](en/02-architecture-design/ui-and-localization.md) · [ADR-0001 summary](en/02-architecture-design/adr-0001-platform-and-maps.md) |
+| **03 — Guides** | [en/03-guides/](en/03-guides/README.md) | [Local development](en/03-guides/local-development.md) · [Optional services](en/03-guides/optional-services.md) · [Release & stores](en/03-guides/release-and-stores.md) |
+| **04 — Reference** | [en/04-reference/](en/04-reference/README.md) | [Configuration & env](en/04-reference/configuration-and-env.md) · [Data sources & APIs](en/04-reference/data-sources-and-apis.md) · [Modules & tests](en/04-reference/modules-and-tests.md) |
+| **05 — Operations & History** | [en/05-operations-history/](en/05-operations-history/README.md) | [Release audit log](en/05-operations-history/release-audit-log.md) · [Changelog & milestones](en/05-operations-history/changelog-and-milestones.md) |
+
+## Localized ADR, deployment, and store guides (13 locales)
+
 Each supported locale has an architecture decision record (ADR), a development/deployment guide, and a dedicated Google Play / Apple App Store publication guide. All guides describe the same source implementation; technical commands and file paths must remain consistent.
 
 | Language | Architecture decision | Deployment | Google Play / App Store |
